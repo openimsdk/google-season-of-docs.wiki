@@ -75,7 +75,7 @@ While OpenIM serves as a cornerstone for developers in creating innovative messa
 For more details or to submit your proposal, please contact [contact@openim.io](mailto:contact@openim.io).
 
 ---
-**Timeline**
+## Timeline
 
 The project will take approximately six months. Here's a timeline approximation of the deliverables.
 
@@ -87,7 +87,7 @@ The project will take approximately six months. Here's a timeline approximation 
 | August - November | Wriritng documentation |
 | December | Feedbacks and adjustments |
 
-**Budget**
+## Budget
 
 The budget consists of tech writer payment, swags, subscriptions, and up to 3 volunteers who would help us with testing and providing feedback on the timeline of the produced content.
 
@@ -107,6 +107,4 @@ The budget consists of tech writer payment, swags, subscriptions, and up to 3 vo
 - [Community and Contribution Guidelines](https://openim.io/community)
 
 We encourage technical writers interested in making a significant impact on OpenIM and the open-source community to join us in these exciting projects. Your expertise can help us create a more inclusive, accessible, and engaging environment for developers around the world.
-
-For budget considerations, the proposals are designed to maximize the use of current community resources and volunteers, focusing the investment on essential areas that provide the greatest value and impact.
 
