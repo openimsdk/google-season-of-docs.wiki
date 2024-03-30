@@ -1,58 +1,112 @@
-## OpenIM Google Season of Docs 2024 Proposal
+# OpenIM / Google Season of Docs 2024
 
-### Introduction
-OpenIM, a leading open-source instant messaging platform, invites technical writers and documentation specialists to join our Google Season of Docs 2024 initiative. Our goal is to enhance OpenIM's documentation, making it more comprehensive, accessible, and beneficial for our global developer community.
+OpenIM is proud to participate in the [2024 Google Season of Docs](https://developers.google.com/season-of-docs), inviting technical writers and documentation enthusiasts to join us in enhancing our documentation and learning resources. OpenIM, a premier open-source instant messaging platform, fosters a robust, scalable, and vibrant developer community. Our platform facilitates seamless communication and collaboration, essential for modern software development.
 
-+ 🌟 `O`-Open Source,
-+ 🌟 `S`-Scalable
-+ 🌟 `C`-Community Driven
-+ 🌟 `I`-Integrated
-+ 🌟 `M`-Multi-functional
+We welcome inquiries and participation through our [community channels](https://openim.io/community).
 
+Below are our documentation project proposals for Google Season of Docs 2024, along with some helpful resources to get acquainted with OpenIM.
 
-But that's not all! We believe that communication and collaboration are key to building a vibrant community. That's why we have a Slack community where you can connect with other developers, share your ideas, and get help. Join us now and be a part of the conversation! 💬
+## Projects
 
+### Project Idea: Community Documentation Enhancement for OpenIM
 
-+ 🚀 [Join our Slack community](https://join.slack.com/t/openimsdk/shared_invite/zt-22720d66b-o_FvKxMTGXtcnnnHiMqe9Q)
-+ 🌟 [Read about OpenIM's community management](https://github.com/openimsdk/community)
-+ 📚 [Openim's community site](https://openim.io)
+#### Problem
+The current community documentation of OpenIM lacks the depth and interactive elements that would enable new contributors and developers to effectively engage with our platform. The documentation needs a comprehensive update to reflect the latest features, best practices, and contributions guidelines.
 
-### Project Goals
-- **Framework Enhancement**: Revamp our community documentation framework to be more intuitive and user-friendly.
-- **Content Overhaul**: Update existing examples, retire outdated APIs, introduce cross-platform support, and reorganize content for clarity.
-- **Deployment Guides**: Enrich documentation with detailed deployment guides across various environments.
-- **Friction Logging**: Audit existing documentation against current examples to identify and log friction points.
-- **Visual and Interactive Updates**: Refresh outdated images/screenshots and integrate interactive elements where applicable.
-- **Link Optimization**: Correct and optimize documentation links for better navigation.
+#### How would we measure success?
+- Increase in community contributions and engagement post-update.
+- Positive feedback from community surveys.
+- Enhanced clarity and reduced queries on community forums.
 
-### Additional Goals
-- **Community and Blog Section**: Develop dedicated sections for community engagement and blogs to share insights, updates, and success stories.
-- **Forge Connection**: Clarify and consolidate any Forge-related documentation for better synergy with OpenIM's ecosystem.
-- **Documentation Architecture**: Implement a structured, scalable documentation architecture to accommodate future growth and updates.
+#### What skills would a technical writer need to work on this project?
+- Understanding of open-source community dynamics.
+- Experience with Markdown and static site generators (e.g., Hugo).
+- Knowledge of instant messaging platforms and their technical frameworks.
 
-### Hands-on Examples and Tutorials
-- Writing unit and end-to-end tests.
-- Backend code writing.
-- Contributing to internationalization and translations.
-- Developing APIs and CICD tools.
+#### Expected outcomes:
 
-### Success Metrics
+* **Must Have**
+  - A structured and intuitive documentation layout.
+  - Updated guides and API references with current examples.
+  - Clear contribution guidelines and best practices.
 
-To ensure the success of OpenIM's documentation project, we will measure outcomes using the following metrics:
-- Reduction in GitHub issue reports related to documentation clarity or obsolescence.
-- Increased page views and user engagement with the documentation, tracked via web analytics.
-- Improved quality of community feedback, collected through surveys and direct feedback channels.
-- Increased positive feedback from new and existing contributors, indicating the documentation improvements have facilitated more effective project participation.
-- An increase in pull requests to the OpenIM project, demonstrating higher community activity and willingness to contribute.
+* **Nice To Have**
+  - Interactive demos and tutorials.
+  - A dedicated section for community stories and contributions.
 
-### Preferred Skills
-- Experience with JavaScript (browser or Node.js).
-- Familiarity with Hugo framework.
-- Previous contributions to top-tier open-source community documentation.
+#### Volunteers / Mentors
+- Community Lead: [Xinwei Xiong](https://github.com/cubxxw)
+- Technical Writer: [To be decided]
 
-### Application Process
-Interested candidates should send their proposals, outlining their experience and vision for the OpenIM documentation project, to `contact@openim.io`.
+#### Contact info
+Please reach out to us at `community@openim.io` for any inquiries or to express your interest.
 
-### Mentor and Support:
+### Project Idea: Building World-Class Learning Documentation for OpenIM
 
-This initiative will be mentored by Xinwei Xiong, whose expertise and guidance will be invaluable. Connect with [Xinwei Xiong](https://github.com/cubxxw).
+#### Problem
+While OpenIM serves as a cornerstone for developers in creating innovative messaging solutions, our platform currently lacks a centralized, comprehensive learning documentation that guides users from basics to advanced usage. This gap hinders potential users and contributors from fully leveraging OpenIM's capabilities.
+
+#### How would we measure success?
+- A comprehensive set of learning materials accessible to developers at all levels.
+- Feedback from the developer community on the usefulness and clarity of the materials.
+- An uptick in platform adoption and contributions.
+
+#### What skills would a technical writer need to work on this project?
+- Proficiency in technical writing, with an ability to simplify complex concepts.
+- Experience in creating educational content for software development.
+- Familiarity with OpenIM or similar instant messaging platforms.
+
+#### Expected outcomes:
+
+* **Must Have**
+  - Beginner to advanced tutorials covering OpenIM features.
+  - Clear, actionable guides on implementing OpenIM in various projects.
+  - FAQ and troubleshooting section for common issues.
+
+* **Nice To Have**
+  - Video tutorials or webinars.
+  - User-generated content section for sharing tips and experiences.
+
+#### Volunteers / Mentors
+- Documentation Lead: [Xinwei Xiong](https://github.com/cubxxw)
+- Educational Specialist: [To be decided]
+
+#### Contact info
+For more details or to submit your proposal, please contact [contact@openim.io](mailto:contact@openim.io).
+
+---
+**Timeline**
+
+The project will take approximately six months. Here's a timeline approximation of the deliverables.
+
+| Date | Action |
+| --- | --- |
+| May | Writer orientation |
+| June | Project ramp-up |
+| July | Re-organizing and re-structuring |
+| August - November | Wriritng documentation |
+| December | Feedbacks and adjustments |
+
+**Budget**
+
+The budget consists of tech writer payment, swags, subscriptions, and up to 3 volunteers who would help us with testing and providing feedback on the timeline of the produced content.
+
+| Type | Amount | Running total | Notes |
+| --- | --- | --- | --- |
+| Tech writer payment | 12000USD | 12000USD |  |
+| T-shirt swags | 250USD | 13000USD | Writer + 3 volunteers |
+| Documentation Tool subscription | 300USD | 13300USD | Writer + Administrator |
+| TOTAL |  | 13300USD |  |
+
+## Resources
+
+### About OpenIM
+
+- [OpenIM Official Website](https://openim.io)
+- [OpenIM GitHub Repository](https://github.com/openimsdk)
+- [Community and Contribution Guidelines](https://openim.io/community)
+
+We encourage technical writers interested in making a significant impact on OpenIM and the open-source community to join us in these exciting projects. Your expertise can help us create a more inclusive, accessible, and engaging environment for developers around the world.
+
+For budget considerations, the proposals are designed to maximize the use of current community resources and volunteers, focusing the investment on essential areas that provide the greatest value and impact.
+
